@@ -1,73 +1,112 @@
-# React + TypeScript + Vite
+# 💬 CHAT-APP — Web Client
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Frontend web application untuk **CHAT-APP**, sebuah aplikasi chatting realtime berbasis web yang modern, responsif, dan scalable.
 
-Currently, two official plugins are available:
+Folder ini berisi kode **client-side (web)** yang bertanggung jawab atas tampilan UI/UX dan interaksi pengguna dengan backend chat server.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## ✨ Fitur Utama
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 💬 Realtime chat
+- 🧑‍🤝‍🧑 Antar pengguna / room chat
+- 🎨 UI modern & responsif
+- ⚡ Fast rendering & smooth interaction
+- 🧩 Struktur kode modular dan mudah dikembangkan
 
-## Expanding the ESLint configuration
+> Catatan: Fitur dapat berkembang sesuai implementasi backend dan roadmap project.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+---
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 🛠️ Tech Stack
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+Teknologi utama yang digunakan pada aplikasi web ini:
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+- **React 18** (Functional Components)
+- **Vite** (Build tool)
+- **Tailwind CSS** (Styling)
+- **Framer Motion** (UI animation)
+- **WebSocket / API** (Realtime communication)
+- **Node.js** (Environment)
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## 📁 Struktur Folder
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+Struktur umum folder `apps/web`:
+
+apps/web/
+├── public/ # Asset statis
+├── src/
+│ ├── components/ # Reusable UI components
+│ ├── pages/ # Halaman aplikasi
+│ ├── hooks/ # Custom React hooks
+│ ├── services/ # API / WebSocket logic
+│ ├── styles/ # Global & utility styles
+│ └── main.jsx
+├── .env.example
+├── index.html
+├── package.json
+└── README.md
+
+
+---
+
+## 🚀 Getting Started
+
+Ikuti langkah berikut untuk menjalankan aplikasi secara lokal.
+
+### 1️⃣ Clone Repository
+
+```bash
+git clone https://github.com/feliix-bert/CHAT-APP.git
+2️⃣ Masuk ke Folder Web
+cd CHAT-APP/apps/web
+3️⃣ Install Dependencies
+npm install
+atau
+
+yarn install
+4️⃣ Setup Environment Variable
+Salin file .env.example menjadi .env lalu sesuaikan nilainya:
+
+cp .env.example .env
+5️⃣ Jalankan Development Server
+npm run dev
+Akses aplikasi di browser:
+
+http://localhost:5173
+📦 Available Scripts
+Command	Deskripsi
+npm run dev	Menjalankan aplikasi di mode development
+npm run build	Build aplikasi untuk production
+npm run preview	Preview hasil build
+🔗 Keterkaitan Backend
+Aplikasi web ini membutuhkan backend/server agar fitur realtime chat dapat berjalan dengan optimal.
+
+Pastikan backend:
+
+Aktif
+
+Endpoint & WebSocket sesuai konfigurasi .env
+
+🤝 Kontribusi
+Kontribusi sangat terbuka 🚀
+
+Langkah singkat:
+
+Fork repository
+
+Buat branch baru
+
+Commit perubahan
+
+Buat Pull Request
+
+📄 Lisensi
+Project ini menggunakan lisensi yang sama dengan repository utama CHAT-APP.
+
+👤 Author
+Felix
+Mahasiswa Informatika • Fullstack Enthusiast
+GitHub: https://github.com/feliix-bert
